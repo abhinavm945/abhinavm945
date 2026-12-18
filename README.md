@@ -6,7 +6,9 @@
 </p>
 
 ### Founder &amp; Creator of [AIStoreHub](https://www.aistorehub.in)
-* **Live Registry:** [https://www.aistorehub.in](https://www.aistorehub.in) - The open registry and package manager for autonomous AI systems, agent skills, and Model Context Protocol (MCP) servers.
+* **Live Registry:** [https://www.aistorehub.in](https://www.aistorehub.in) - Open-source registry for `13,700+` AI agents, agent skills, and Model Context Protocol (MCP) servers.
+* **Zero-Upload Browser Tools:** [759+ Free Local Developer &amp; AI Utilities](https://www.aistorehub.in/tools) (PDF, image, JSON, JWT, AI token counter, and AI evals).
+* **AI Model Parameter Specs:** [Model Architecture &amp; Context Reference](https://www.aistorehub.in/models) (`Qwen 4`, `Mistral 5`, `Gemini Titanium`) + [MCP Security Check](https://www.aistorehub.in/security-check).
 * **CLI Package:** Creator of [AIStoreHub CLI](https://github.com/abhinavm945/aistorehub-cli) on PyPI (`pip install aistorehub`).
 * **Curated Directory:** Maintainer of [Awesome MCP Servers](https://github.com/abhinavm945/awesome-mcp-servers) for Cursor, Claude Desktop, and Windsurf.
 * **Featured Open-Source AI Systems:**
@@ -16,7 +18,7 @@
   * [VoiceStudio AI Synthesizer](https://www.aistorehub.in/community/catalog/voicestudio)
   * [Filesystem MCP Sandboxed Tool](https://www.aistorehub.in/community/catalog/mcp-filesystem)
 * **Engineering Blog & Technical Handbooks:**
-  * [Top 25 Model Context Protocol Servers for Cursor &amp; Claude](https://www.aistorehub.in/blog/top-mcp-servers-cursor-claude-2026)
+  * [Best Open-Source MCP Servers for Cursor &amp; Claude Code (2027)](https://www.aistorehub.in/blog/best-mcp-servers-for-cursor-and-claude-code-2026)
   * [How to Build an MCP Server with Python FastMCP](https://www.aistorehub.in/blog/how-to-build-python-mcp-server-fastmcp)
   * [Where is claude_desktop_config.json? Exact Paths for Windows &amp; Mac](https://www.aistorehub.in/blog/claude-desktop-mcp-setup-troubleshooting-guide)
 
